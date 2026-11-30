@@ -1,0 +1,20 @@
+# BIC21203 Web Development — Lab 5a: Server-Side Scripting (PHP)
+
+Repository for **Lab #5a: Server-Side Scripting (PHP)**, covering PHP variables, HTML table rendering, multidimensional associative arrays with `foreach` loops, and user-defined PHP functions.
+
+## Student Information
+* **Name:** Pavinness A/L Murugaiah
+* **Matric Number:** CI250036
+* **Course:** Bachelor of Computer Science (Web Technology) with Honours (FSKTM, UTHM)
+* **GitHub Repository:** [https://github.com/PavinZ/webdev-lab5a](https://github.com/PavinZ/webdev-lab5a)
+
+---
+
+## Project Structure
+
+```text
+lab_5a/
+├── lab5a_q1.php   # Question 1: PHP variables displayed inside an HTML table
+├── lab5a_q2.php   # Question 2: Multidimensional associative array rendered using foreach
+├── lab5a_q3.php   # Question 3: User-defined calculateArea() function for rectangle area
+└── README.md      # Project documentation
